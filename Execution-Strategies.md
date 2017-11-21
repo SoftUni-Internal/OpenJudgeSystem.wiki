@@ -15,9 +15,45 @@ When a lecturer or admin creates a Problem he has to add a bunch of information 
 * `JavaPreprocessCompileExecuteAndCheck` **Java code** | _compiled by:_ [javac](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html), _executed by:_ [java.exe](https://java.com/en/download/whatis_java.jsp)
 * `JavaZipFileCompileExecuteAndCheck` **Java zip file** | _compiled by:_ [javac](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html), _executed by:_ [java.exe](https://java.com/en/download/whatis_java.jsp)
 * `NodeJsPreprocessExecuteAndCheck` **JavaScript code (NodeJS)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
+... <details><summary>Dependancies</summary>
+  * [Underscore.js](http://underscorejs.org/)
+</details>
+
 * `NodeJsPreprocessExecuteAndRunUnitTestsWithMocha` **JavaScript code (Mocha unit tests)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
+... <details><summary>Dependancies</summary>
+  * [Underscore.js](http://underscorejs.org/)
+  * [Mocha](https://www.npmjs.com/package/mocha)
+  * [Sinon](https://www.npmjs.com/package/sinon)
+  * [Chai](https://www.npmjs.com/package/chai)
+  * [Sinon-Chai](https://www.npmjs.com/package/sinon-chai)
+</details>
+
 * `NodeJsPreprocessExecuteAndRunJsDomUnitTests` **JavaScript code (DOM unit tests)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
+... <details><summary>Dependancies</summary>
+  * [Underscore.js](http://underscorejs.org/)
+  * [Mocha](https://www.npmjs.com/package/mocha)
+  * [Sinon](https://www.npmjs.com/package/sinon)
+  * [Chai](https://www.npmjs.com/package/chai)
+  * [Sinon-Chai](https://www.npmjs.com/package/sinon-chai)
+  * [jsdom](https://www.npmjs.com/package/jsdom)
+  * [jQuery](https://www.npmjs.com/package/jquery)
+</details>
+
 * `NodeJsExecuteAndRunAsyncJsDomTestsWithReactExecutionStrategy` **JavaScript code (Async DOM unit tests with React)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
+... <details><summary>Dependancies</summary>
+  * [Underscore.js](http://underscorejs.org/)
+  * [Mocha](https://www.npmjs.com/package/mocha)
+  * [Sinon](https://www.npmjs.com/package/sinon)
+  * [Chai](https://www.npmjs.com/package/chai)
+  * [Sinon-Chai](https://www.npmjs.com/package/sinon-chai)
+  * [jsdom](https://www.npmjs.com/package/jsdom)
+  * [Handlebars](https://www.npmjs.com/package/handlebars)
+  * [Babel](https://www.npmjs.com/package/Babel)
+  * [React](https://www.npmjs.com/package/react)
+  * [React JSX plugin](https://www.npmjs.com/package/babel-plugin-transform-react-jsx)
+  * [React-DOM](https://www.npmjs.com/package/@types/react-dom)
+</details>
+
 * `PythonExecuteAndCheck` **Python code** | _compiled by:_ , _executed by:_ [Python.exe](https://www.python.org/)
 * `PhpCliExecuteAndCheck` **PHP code (CLI)** |  _compiled by:_ , _executed by:_ [PHP CLI](http://php.net/manual/bg/features.commandline.php)
 * `PhpCgiExecuteAndCheck` **PHP code (CGI)** | _compiled by_: , _executed by_: [PHP CGI](http://php.net/manual/bg/install.unix.commandline.php)
