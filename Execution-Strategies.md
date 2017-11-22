@@ -15,12 +15,12 @@ When a lecturer or admin creates a Problem he has to add a bunch of information 
 * `JavaPreprocessCompileExecuteAndCheck` **Java code** | _compiled by:_ [javac](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html), _executed by:_ [java.exe](https://java.com/en/download/whatis_java.jsp)
 * `JavaZipFileCompileExecuteAndCheck` **Java zip file** | _compiled by:_ [javac](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html), _executed by:_ [java.exe](https://java.com/en/download/whatis_java.jsp)
 * `NodeJsPreprocessExecuteAndCheck` **JavaScript code (NodeJS)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
-... <details><summary>Dependancies</summary>
+... <details><summary>Dependencies</summary>
   * [Underscore.js](http://underscorejs.org/)
 </details>
 
 * `NodeJsPreprocessExecuteAndRunUnitTestsWithMocha` **JavaScript code (Mocha unit tests)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
-... <details><summary>Dependancies</summary>
+... <details><summary>Dependencies</summary>
   * [Underscore.js](http://underscorejs.org/)
   * [Mocha](https://www.npmjs.com/package/mocha)
   * [Sinon](https://www.npmjs.com/package/sinon)
@@ -29,7 +29,7 @@ When a lecturer or admin creates a Problem he has to add a bunch of information 
 </details>
 
 * `NodeJsPreprocessExecuteAndRunJsDomUnitTests` **JavaScript code (DOM unit tests)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
-... <details><summary>Dependancies</summary>
+... <details><summary>Dependencies</summary>
   * [Underscore.js](http://underscorejs.org/)
   * [Mocha](https://www.npmjs.com/package/mocha)
   * [Sinon](https://www.npmjs.com/package/sinon)
@@ -40,7 +40,7 @@ When a lecturer or admin creates a Problem he has to add a bunch of information 
 </details>
 
 * `NodeJsExecuteAndRunAsyncJsDomTestsWithReactExecutionStrategy` **JavaScript code (Async DOM unit tests with React)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
-... <details><summary>Dependancies</summary>
+... <details><summary>Dependencies</summary>
   * [Underscore.js](http://underscorejs.org/)
   * [Mocha](https://www.npmjs.com/package/mocha)
   * [Sinon](https://www.npmjs.com/package/sinon)
