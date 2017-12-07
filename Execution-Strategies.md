@@ -80,7 +80,7 @@ When a lecturer or admin creates a Problem he has to add a bunch of information 
   * [jQuery](https://www.npmjs.com/package/jquery)
 </details>
 
-### Strategies that compile and execute unit tests from submitted solution against a predefined code
+### Strategies that compile and execute unit tests from submitted binary solution against a predefined code
 * `CSharpUnitTestsExecutionStrategy` **C# Unit Tests** | _compiled by:_ [NUnit-Console](http://nunit.org/docs/2.2/nunit-console.html), _tests executed by:_ [NUnit](http://nunit.org/)
 * `JavaUnitTestsExecutionStrategy` **Java Unit Tests** | _compiled by:_ [javac](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html), _tests executed by:_ [JUnit](http://junit.org/junit5/docs/current/user-guide/)
 * `NodeJsPreprocessExecuteAndRunCodeAgainstUnitTestsWithMochaExecutionStrategy` **JavaScript code (Unit Tests with Sinon and Mocha)** _compiled by:_ , _tests executed by:_ [Sinon](http://sinonjs.org/), [Mocha](https://mochajs.org/)
@@ -89,3 +89,15 @@ When a lecturer or admin creates a Problem he has to add a bunch of information 
 * `NodeJsZipExecuteHtmlAndCssStrategy` **HTML and CSS Zip File (DOM and Mocha)** | _compiled by:_ , _executed by:_ [Node.js](https://nodejs.org/en/)
 * `DotNetCoreTestRunner` **.NET Core Test Runner** | _compiled by:_ [MSBuild](https://msdn.microsoft.com/en-us/library/dd393574.aspx), _executed by:_ [MSBuild](https://msdn.microsoft.com/en-us/library/dd393574.aspx)
 * `PhpProjectWithDbExecutionStrategy` **PHP Project with DB** | _compiled by:_ , _executed by:_ [PHP CLI](http://php.net/manual/bg/features.commandline.php)
+
+### SQL Strategies
+
+#### SQL Strategies that prepare database from test input query, run a submitted query on this database and check result against a predefined output
+* `SqlServerLocalDbPrepareDatabaseAndRunQueriesExecutionStrategy` **SQL Server prepare DB & run queries**
+* `MySqlPrepareDatabaseAndRunQueriesExecutionStrategy` **MySQL prepare DB & run queries**
+
+#### SQL Strategies that prepare database from submitted skeleton or query, run a predefined query on this database and check result against a predefined output
+* `SqlServerLocalDbRunQueriesAndCheckDatabaseExecutionStrategy` **SQL Server run queries & check DB**
+* `SqlServerLocalDbRunSkeletonRunQueriesAndCheckDatabaseExecutionStrategy` **SQL Server run skeleton, run queries & check DB**
+* `MySqlRunQueriesAndCheckDatabaseExecutionStrategy` **MySQL run queries & check DB**
+* `MySqlRunSkeletonRunQueriesAndCheckDatabaseExecutionStrategy` **MySQL run skeleton, run queries & check DB**
