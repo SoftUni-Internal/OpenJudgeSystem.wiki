@@ -9,6 +9,7 @@ When a lecturer or admin creates a Problem he has to add a bunch of information 
 ***
 ### Strategies that compile the user code, give input and check the output against a predefined values.
 * `CompileExecuteAndCheckExecutionStrategy` **C# code**, **C# project/solution** | _compiled by:_ [MSBuild](https://msdn.microsoft.com/en-us/library/dd393574.aspx), _executed by:_ [MSBuild](https://msdn.microsoft.com/en-us/library/dd393574.aspx)
+* `DotNetCoreCompileExecuteAndCheckExecutionStrategy` **C# .NET Core code** | _compiled by:_ [dotnet CLI](https://docs.microsoft.com/en-us/dotnet/core/tools/?tabs=netcore2x), _executed by:_ [dotnet CLI](https://docs.microsoft.com/en-us/dotnet/core/tools/?tabs=netcore2x)
 * `DotNetCoreProjectExecutionStrategy` **.NET Core Project** | _compiled by:_ [dotnet CLI](https://docs.microsoft.com/en-us/dotnet/core/tools/?tabs=netcore2x), _executed by:_ [dotnet CLI](https://docs.microsoft.com/en-us/dotnet/core/tools/?tabs=netcore2x)
 * `CPlusPlusCompileExecuteAndCheckExecutionStrategy` **C++ code** | _compiled by:_ [g++](https://courses.cs.washington.edu/courses/cse326/00wi/unix/g++.html), _executed by:_ [g++](https://courses.cs.washington.edu/courses/cse326/00wi/unix/g++.html)
 * `CPlusPlusZipFileExecutionStrategy` **C++ Zip File** | _compiled by:_ [g++](https://courses.cs.washington.edu/courses/cse326/00wi/unix/g++.html), _executed by:_ [g++](https://courses.cs.washington.edu/courses/cse326/00wi/unix/g++.html)
